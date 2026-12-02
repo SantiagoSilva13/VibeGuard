@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+vibeguard_report.html
+vibeguard_findings.json
+test-hack.py
